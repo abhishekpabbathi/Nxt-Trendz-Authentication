@@ -1,0 +1,42 @@
+/* Write your CSS code here */
+.bg-container-header {
+  height: 10vh;
+  width: 100vw;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.nav-container {
+  height: 15vh;
+  width: 90vw;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 50px;
+}
+.website-logo-image {
+  height: 50px;
+  width: 200px;
+}
+.home-product-login-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.logout-button {
+  height: 30px;
+  width: 100px;
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.list{
+  list-style-type: none;
+  font-size: 20px;
+}

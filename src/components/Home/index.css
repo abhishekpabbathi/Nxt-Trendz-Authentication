@@ -1,0 +1,46 @@
+/* Write your CSS code here */
+.bg-container-home {
+  height: 100vh;
+  width: 100vw;
+  background-color: white;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.body-content-image-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  height: 70vh;
+  margin-top: 20px;
+
+  justify-content: space-between;
+  margin-left: 40px;
+  margin-right: 100px;
+}
+.head-para-button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.clothes-that-get-you-image {
+  height: 70vh;
+  width: 40vw;
+}
+.shop-now-button {
+  background-color: #0b69ff;
+  color: white;
+
+  height: 40px;
+  width: 150px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.heading {
+  font-size: 60px;
+}
+.paragraph {
+  font-size: 25px;
+}

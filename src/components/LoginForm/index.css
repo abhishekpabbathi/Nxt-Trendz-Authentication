@@ -1,0 +1,72 @@
+/* Write your CSS code here */
+* {
+  margin: 0px;
+}
+.bg-container-loginForm {
+  height: 100vh;
+  width: 100vw;
+  background-color: white;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.websitelogin-image {
+  height: 50vh;
+  width: 50vw;
+  margin-left: 80px;
+}
+.login-container {
+  margin-right: 100px;
+
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  width: 35vw;
+
+  gap: 10px;
+}
+.website-logo-image {
+  height: 80px;
+  width: 300px;
+}
+.username-login-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.login-button {
+  height: 6vh;
+  width: 420px;
+  color: white;
+  background-color: #0b69ff;
+  border: none;
+  border-radius: 9px;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 30px;
+  cursor: pointer;
+}
+.username-input {
+  height: 6vh;
+  width: 400px;
+
+  padding-left: 20px;
+  font-size: 20px;
+  color: black;
+  background-color: #e2e8f0;
+  border-radius: 9px;
+  border: 0px;
+}
+.label {
+  padding-top: 10px;
+}
+.error-message {
+  color: red;
+}
